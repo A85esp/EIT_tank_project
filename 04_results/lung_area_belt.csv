@@ -1,0 +1,4 @@
+slice,S_mm,thorax_mm2,right_mm2,left_mm2,total_mm2,right_pct,left_pct,total_pct,total_pct_at_minus100HU,total_pct_at_minus50HU,lung_median_HU
+5 mm below belt,1463.1,7195,1351,672,2023,18.8,9.3,28.1,26.8,29.5,-233
+belt level,1467.9,7174,1226,697,1923,17.1,9.7,26.8,25.6,27.9,-223
+5 mm above belt,1473.5,7054,1085,759,1844,15.4,10.8,26.1,25.1,27.1,-213

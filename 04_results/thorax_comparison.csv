@@ -1,0 +1,5 @@
+subject,level,points,perimeter_mm,area_mm2,depth_width,depth_fraction_behind,mismatch_with_symmetrised_pct,own_8_harmonics_pct,our_model_same_area_pct,measured_circumference_cm,predicted_circumference_cm
+"Neonate, 2.8 kg",4th intercostal space,51,319,7175,0.76,0.34,3.7,3.8,4.0,,
+"Infant 356, 7.2 kg",5th rib,27,445,14761,0.74,0.34,3.5,3.6,8.7,44.5,43.6
+"Infant 357, 9.52 kg",5th rib,29,477,17128,0.76,0.38,5.9,6.0,10.0,47.7,47.9
+"ICRP newborn phantom, 3.5 kg",4th intercostal space,,368,9117,0.72,0.64,0.4,3.3,13.1,,

@@ -1,0 +1,346 @@
+{
+  "1_shape_model": {
+    "slices": [
+      {
+        "slice": "5 mm below belt",
+        "S_mm": 1463.3,
+        "points": 34,
+        "perimeter_mm": 314.8,
+        "convex_perimeter_mm": 313.2,
+        "area_mm2": 7196,
+        "width_mm": 105.9,
+        "depth_mm": 82.9,
+        "depth_width": 0.78,
+        "depth_fraction_behind": 0.34,
+        "mismatch_with_mirror_pct": 8.1,
+        "mismatch_with_symmetrised_pct": 4.1,
+        "a0_mm": 47.62,
+        "fourier_vs_CT_pct": 4.6,
+        "fourier_vs_symmetrised_pct": 2.2,
+        "convex_vs_CT_pct": 5.3,
+        "convex_vs_symmetrised_pct": 3.0
+      },
+      {
+        "slice": "belt level",
+        "S_mm": 1468.1,
+        "points": 51,
+        "perimeter_mm": 318.5,
+        "convex_perimeter_mm": 315.2,
+        "area_mm2": 7175,
+        "width_mm": 108.3,
+        "depth_mm": 82.8,
+        "depth_width": 0.76,
+        "depth_fraction_behind": 0.34,
+        "mismatch_with_mirror_pct": 7.5,
+        "mismatch_with_symmetrised_pct": 3.7,
+        "a0_mm": 47.53,
+        "fourier_vs_CT_pct": 4.0,
+        "fourier_vs_symmetrised_pct": 1.4,
+        "convex_vs_CT_pct": 4.9,
+        "convex_vs_symmetrised_pct": 2.6
+      },
+      {
+        "slice": "5 mm above belt",
+        "S_mm": 1473.7,
+        "points": 31,
+        "perimeter_mm": 318.4,
+        "convex_perimeter_mm": 314.3,
+        "area_mm2": 7052,
+        "width_mm": 112.0,
+        "depth_mm": 80.7,
+        "depth_width": 0.72,
+        "depth_fraction_behind": 0.33,
+        "mismatch_with_mirror_pct": 7.9,
+        "mismatch_with_symmetrised_pct": 3.9,
+        "a0_mm": 47.05,
+        "fourier_vs_CT_pct": 4.9,
+        "fourier_vs_symmetrised_pct": 2.7,
+        "convex_vs_CT_pct": 6.1,
+        "convex_vs_symmetrised_pct": 4.2
+      }
+    ],
+    "coefficients_c1_to_c8": [
+      0.005,
+      -0.112,
+      0.045,
+      -0.062,
+      -0.057,
+      0.007,
+      0.014,
+      -0.007
+    ],
+    "perimeter_over_a0_fourier": 6.62,
+    "perimeter_over_a0_convex": 6.6,
+    "mismatch_between_slices_pct": {
+      "5 mm below belt / belt level": 2.5,
+      "belt level / 5 mm above belt": 3.4,
+      "5 mm below belt / 5 mm above belt": 4.7
+    },
+    "convex_extra_area_pct": 1.7,
+    "outline_not_touched_by_belt_pct": 42,
+    "max_gap_fourier_convex_mm": 2.4,
+    "tank": {
+      "a0_mm": 46.96,
+      "perimeter_mm": 310.0,
+      "area_mm2": 7126,
+      "width_mm": 106.1,
+      "depth_mm": 80.4,
+      "inner_perimeter_mm": 297.4,
+      "inner_area_mm2": 6518,
+      "electrode_pitch_mm": 9.69
+    },
+    "predicted_circumference_2800g_cm": 31.2
+  },
+  "2_first_model": {
+    "mismatch_with_CT_pct": {
+      "circle": 17.4,
+      "superellipse_literature": 20.5,
+      "superellipse_fitted": 6.7,
+      "fourier_mean_of_three_slices": 4.0,
+      "fourier_this_slice_only": 3.8
+    },
+    "fitted_parameters": {
+      "width_mm": 99.74,
+      "depth_mm": 82.67,
+      "lam": 0.17,
+      "n_front": 3.42,
+      "n_back": 1.75
+    }
+  },
+  "3_other_thoraces": {
+    "icrp_lungs": {
+      "section_pct": {
+        "+5.3 mm": {
+          "lungs": 22.9,
+          "right": 12.7,
+          "left": 10.1,
+          "heart": 11.5
+        },
+        "+0.0 mm": {
+          "lungs": 25.2,
+          "right": 15.0,
+          "left": 10.2,
+          "heart": 12.1
+        },
+        "-5.3 mm": {
+          "lungs": 27.6,
+          "right": 17.0,
+          "left": 10.6,
+          "heart": 11.0
+        }
+      },
+      "lung_height_mm": 61,
+      "apex_above_slice_mm": 33,
+      "base_below_slice_mm": 28,
+      "volume_ml": {
+        "right": 50.7,
+        "left": 46.4,
+        "total": 97.1
+      }
+    },
+    "subjects": [
+      {
+        "subject": "Neonate, 2.8 kg",
+        "level": "4th intercostal space",
+        "points": 51,
+        "perimeter_mm": 319,
+        "area_mm2": 7175,
+        "depth_width": 0.76,
+        "depth_fraction_behind": 0.34,
+        "mismatch_with_symmetrised_pct": 3.7,
+        "own_8_harmonics_pct": 3.8,
+        "our_model_same_area_pct": 4.0
+      },
+      {
+        "subject": "Infant 356, 7.2 kg",
+        "level": "5th rib",
+        "points": 27,
+        "perimeter_mm": 445,
+        "area_mm2": 14761,
+        "depth_width": 0.74,
+        "depth_fraction_behind": 0.34,
+        "mismatch_with_symmetrised_pct": 3.5,
+        "own_8_harmonics_pct": 3.6,
+        "our_model_same_area_pct": 8.7,
+        "measured_circumference_cm": 44.5,
+        "predicted_circumference_cm": 43.6
+      },
+      {
+        "subject": "Infant 357, 9.52 kg",
+        "level": "5th rib",
+        "points": 29,
+        "perimeter_mm": 477,
+        "area_mm2": 17128,
+        "depth_width": 0.76,
+        "depth_fraction_behind": 0.38,
+        "mismatch_with_symmetrised_pct": 5.9,
+        "own_8_harmonics_pct": 6.0,
+        "our_model_same_area_pct": 10.0,
+        "measured_circumference_cm": 47.7,
+        "predicted_circumference_cm": 47.9
+      },
+      {
+        "subject": "ICRP newborn phantom, 3.5 kg",
+        "level": "4th intercostal space",
+        "points": "",
+        "perimeter_mm": 368,
+        "area_mm2": 9117,
+        "depth_width": 0.72,
+        "depth_fraction_behind": 0.64,
+        "mismatch_with_symmetrised_pct": 0.4,
+        "own_8_harmonics_pct": 3.3,
+        "our_model_same_area_pct": 13.1
+      }
+    ]
+  },
+  "4_lung_area_belt": {
+    "slices": [
+      {
+        "slice": "5 mm below belt",
+        "S_mm": 1463.1,
+        "thorax_mm2": 7195,
+        "right_mm2": 1351,
+        "left_mm2": 672,
+        "total_mm2": 2023,
+        "right_pct": 18.8,
+        "left_pct": 9.3,
+        "total_pct": 28.1,
+        "total_pct_at_minus100HU": 26.8,
+        "total_pct_at_minus50HU": 29.5,
+        "lung_median_HU": -233
+      },
+      {
+        "slice": "belt level",
+        "S_mm": 1467.9,
+        "thorax_mm2": 7174,
+        "right_mm2": 1226,
+        "left_mm2": 697,
+        "total_mm2": 1923,
+        "right_pct": 17.1,
+        "left_pct": 9.7,
+        "total_pct": 26.8,
+        "total_pct_at_minus100HU": 25.6,
+        "total_pct_at_minus50HU": 27.9,
+        "lung_median_HU": -223
+      },
+      {
+        "slice": "5 mm above belt",
+        "S_mm": 1473.5,
+        "thorax_mm2": 7054,
+        "right_mm2": 1085,
+        "left_mm2": 759,
+        "total_mm2": 1844,
+        "right_pct": 15.4,
+        "left_pct": 10.8,
+        "total_pct": 26.1,
+        "total_pct_at_minus100HU": 25.1,
+        "total_pct_at_minus50HU": 27.1,
+        "lung_median_HU": -213
+      }
+    ],
+    "soft_tissue_median_HU": 37,
+    "lung_size_belt": {
+      "right": {
+        "width_mm": 31.8,
+        "depth_mm": 58.4
+      },
+      "left": {
+        "width_mm": 25.6,
+        "depth_mm": 55.3
+      }
+    }
+  },
+  "5_lung_volume": {
+    "volume_ml": {
+      "right": 56.5,
+      "left": 40.9,
+      "total": 97.4
+    },
+    "volume_ml_by_threshold": {
+      "-100": {
+        "right": 54.0,
+        "left": 38.4,
+        "total": 92.4
+      },
+      "-75": {
+        "right": 56.5,
+        "left": 40.9,
+        "total": 97.4
+      },
+      "-50": {
+        "right": 58.7,
+        "left": 43.3,
+        "total": 102.0
+      }
+    },
+    "missing_below_last_slice_ml": 0.2,
+    "belt_slice_mm2": {
+      "right": 1226,
+      "left": 697
+    },
+    "apex_above_belt_mm": {
+      "right": 27,
+      "left": 23
+    },
+    "last_slice_below_belt_mm": 42.8,
+    "largest_section": {
+      "right": {
+        "area_mm2": 1699,
+        "height_mm": -14.4
+      },
+      "left": {
+        "area_mm2": 1265,
+        "height_mm": -24.8
+      }
+    },
+    "mean_HU": -235,
+    "gas_fraction": 0.26,
+    "prism_height_same_volume_mm": {
+      "right": 46,
+      "left": 59
+    },
+    "gas_volume_ml": 25
+  },
+  "6_tank_design": {
+    "heights_mm": {
+      "electrode_plane": 55.0,
+      "water": 110.0,
+      "water_minimum": 100.0,
+      "wall": 130.0,
+      "base": 5.0,
+      "lid": 5.0
+    },
+    "half_diameter_mm": {
+      "depth": 40,
+      "width": 53
+    },
+    "water_volume_without_lungs_ml": 717,
+    "lung_scale_factor": 0.997,
+    "lungs": {
+      "right": {
+        "area_mm2": 1219,
+        "distance_to_inner_wall_mm": 3.4,
+        "volume_ml": 55.9
+      },
+      "left": {
+        "area_mm2": 693,
+        "distance_to_inner_wall_mm": 5.2,
+        "volume_ml": 40.5
+      }
+    },
+    "lungs_total_mm2": 1911,
+    "lungs_pct_of_outer_section": 26.8,
+    "lungs_pct_of_inner_section": 29.3,
+    "lung_apex_z_mm": {
+      "right": 82,
+      "left": 78
+    },
+    "lowest_lung_seen_z_mm": 12,
+    "example_tank_for_2000_mm2": {
+      "tank_area_mm2": 7407,
+      "perimeter_mm": 316.1,
+      "scale": 1.02,
+      "electrode_pitch_mm": 9.88
+    }
+  }
+}
