@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+shapely>=2.0
+scikit-image>=0.22
+pydicom>=2.4
